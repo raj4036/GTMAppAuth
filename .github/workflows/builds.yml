@@ -9,7 +9,7 @@ jobs:
   cron:
     runs-on: ${{ matrix.os }}
     strategy:
-      fail-fast: false
+      fail-: false
       matrix:
         os: [macos-13]
   
